@@ -1,1 +1,1 @@
-Welcome to the BlockMath wiki!
+![](tower.png)
